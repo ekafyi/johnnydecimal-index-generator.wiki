@@ -15,5 +15,3 @@
 * [x] Copy generated text
 * [x] Share on mobile OS with [Web Share API](https://web.dev/web-share/)
 
-## Bugs 🐞
-* [ ] Tweet copy text missing URL
