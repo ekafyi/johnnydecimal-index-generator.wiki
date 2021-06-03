@@ -8,7 +8,7 @@
 
 
 ## Tentative
-
+* [ ] Add option to start from 0 (have `00-09`, `10`, `20`, `10.00`, `20.00` etc)
 
 ## Shipped ⛵️
 * [x] Core functionalities: add, edit, delete, reorder Areas, Categories, Things
