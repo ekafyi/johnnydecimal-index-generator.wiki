@@ -1,7 +1,8 @@
-# JD Index Generator web app roadmap
+# JD Index Generator Features Roadmap
 
 ## Short-term
 * [ ] Enable save generated text to local file with [File System Access API](https://web.dev/file-system-access/)
+* [ ] Enable skip/ignore item
 
 ## Long-term
 
